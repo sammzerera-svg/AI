@@ -1,0 +1,33 @@
+Environment Setup Report
+
+To: Operations Manager  
+From: Specialist Samuel Mzerera  
+Date: June 20, 2026  
+Subject: Python Development Environment Setup and Troubleshooting Documentation  
+
+---
+
+1. Executive Summary
+This report documents the successful installation and configuration of the Python data analysis environment. All core components are now fully functional, verified, and ready for deployment. This document outlines the software installed, the steps taken during configuration, and the resolution of a common library visibility issue.
+
+2. Software Installed
+The following software tools and libraries were installed to establish a standard data analysis workspace:
+* Python: The underlying programming language and runtime environment required to execute data tools and automation scripts.
+* PIP (Package Installer for Python): The standard management utility used to safely download, install, and update additional software plug-ins and libraries.
+* Pandas Library: A specialized toolset used for organizing, analyzing, and cleaning large amounts of structured data efficiently.
+
+3. Installation Steps Taken
+The setup process was executed systematically to ensure a clean configuration:
+* Core Installation: Downloaded and installed the official Python software package, ensuring it was correctly registered with the computer's system path so it can be opened from any location.
+* Verification: Opened the computer's command interface to run a live test, confirming that the system recognizes the correct version of Python.
+* Tool Deployment: Used the built-in package manager to download and attach the required data-handling tools (including the Pandas library).
+* Live Functional Test: Opened an interactive test session inside Python to run basic commands and verify that the core system and its tools communicate seamlessly.
+
+4. Investigation and Resolution of the Library Error
+During setup, we investigated a common issue where a user received a "Module Not Found" error when attempting to use the data-handling library (Pandas), despite being certain they had already installed it.
+
+* The Cause: This issue occurs because a computer can have multiple independent copies or versions of Python running at the same time. The user installed the data library into one copy of Python, but their code editor or project was looking inside a completely different copy. Because the two copies do not share files, the system reported that the library could not be found.
+* The Resolution: To fix this, we synchronized the environment. We identified the exact copy of Python that the user's workspace was actively running and re-ran the installer specifically for that environment. This ensured the data library was placed in the exact folder where the system was looking for it, completely clearing the error and restoring full functionality.
+
+5. Conclusion
+The workspace environment is fully optimized and isolated from conflicting software versions. The configuration process has been thoroughly tested, and tools are verified as operational.
